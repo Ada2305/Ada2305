@@ -1,5 +1,5 @@
 ## Hi, I'm Ada 👋
-I'm an undergraduate student majoring in Economics and Computer Science at NYU.
+I'm an undergraduate student majoring in Economics and Math at NYU.
 
 **Programming Languages:** Python, Java, HTML/CSS, C++, JavaScript
 
